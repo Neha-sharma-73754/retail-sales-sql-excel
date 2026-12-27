@@ -1,0 +1,13 @@
+order_id,order_date,region,category,product,customer_type,quantity,unit_price,payment_mode
+1001,2026-01-05,North,Electronics,Wireless Mouse,New,2,650,UPI
+1002,2026-01-07,West,Clothing,Cotton Kurti,Repeat,1,1200,Card
+1003,2026-01-12,South,Electronics,USB Hub,New,1,950,UPI
+1004,2026-01-15,East,Home,Desk Lamp,New,2,800,COD
+1005,2026-01-19,North,Clothing,Denim Jacket,Repeat,1,2100,Card
+1006,2026-01-24,West,Electronics,Keyboard,Repeat,1,1400,UPI
+1007,2026-02-02,South,Home,Storage Box,New,3,450,UPI
+1008,2026-02-08,East,Clothing,Dupatta Set,New,2,900,Card
+1009,2026-02-14,North,Electronics,Headphones,Repeat,1,1800,UPI
+1010,2026-02-20,West,Home,Table Organizer,New,2,550,COD
+1011,2026-02-26,South,Clothing,Kurti Set,Repeat,2,1350,UPI
+1012,2026-03-03,East,Electronics,Power Bank,New,1,1600,Card
